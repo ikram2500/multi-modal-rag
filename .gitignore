@@ -1,0 +1,7 @@
+ragenv/
+__pycache__/
+*.pyc
+dbv1/
+dbv2/
+.DS_Store
+*.log
